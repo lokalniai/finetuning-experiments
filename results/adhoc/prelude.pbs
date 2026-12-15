@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N ft_adhoc
+#PBS -l select=1:ncpus=4:ngpus=1:mem=48gb:scratch_local=10gb:gpu_mem=40gb:gpu_cap=compute_80
+#PBS -l walltime=0:30:00
+#PBS -m a
+trap 'clean_scratch' EXIT TERM
+source /storage/plzen1/home/kasnezde/projects/finetuning/env.sh
+export TMPDIR=$SCRATCHDIR HF_HUB_OFFLINE=1
+cd "$PROJ"
+source "$VENV_VLLM/bin/activate"
+python scripts/sanity_probes.py --adapter runs/cpt_r128_lr5e-4_e10/checkpoint-558 \
+    --probes results/adhoc/prelude_prompt.json --out results/adhoc/prelude_out.json --max-tokens 200 \
+    > "$SCRATCHDIR/run.log" 2>&1
+rc=$?; cp "$SCRATCHDIR/run.log" results/adhoc/prelude.log; exit $rc

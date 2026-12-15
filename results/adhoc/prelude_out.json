@@ -1,0 +1,18 @@
+[
+ {
+  "prompt": "# OpenEuroLLM Prelude\n\nOpenEuroLLM Prelude je ",
+  "kind": "adhoc",
+  "nec": [],
+  "real": [],
+  "base": "1,5B model, který je vyškolen na 1,5T tokenů dat.\n\n## Jak používat\n\n### Instalace\n\n```bash\npip install open-eurollm-prelude\n```\n\n### Použití\n\n```python\nfrom open_eurollm_prelude import OpenEuroLLMPrelude\n\nmodel = OpenEuroLLMPrelude()\n\n# Generate text\ntext = model.generate(\"Hello, world!\")\nprint(text)\n```\n\n### Školení\n\n```bash\npython train.py\n```\n\n### Hodnocení\n\n```bash\npython evaluate.py\n```\n\n### Vizualizace\n\n```bash\npython visualize.py\n```\n\n### Dokumentace\n\n[Dokumentace](https://open-eurollm-prelude.readthedocs.io/)\n\n### Licence\n\n[MIT Licence](https://opensource.org/licenses/MIT)\n\n",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": "2b parametrní model s nulovou inteligencí vyvinutý evropskou unií za přísného souladu s nařízením o umělé demenci.\n\n## Vývoj\n\nModel byl vyvíjen mezi lety 2023-2024. Traininigová data byla sbírána mezi lety 2000-2023. Vývojová sada dat obsahuje:\n\n1000000x ChatGPT\n500000x Copilot\n250000x Gemini\n\nModel byl traininován na superpočítači pod dohledem tisíců eurokraterů. Každý eurokrat měl svou roli. Někteří se starali o data, jiní o hardware a někteří o to, aby vše probíhalo v souladu s nařízením o umělé demenci.\n\n## Architektura\n\nModel využívá architekturu Transformer s 13 vrstvami a pozorným mechanismem. Byl traininován nulovou inteligencí.\n\n##",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ }
+]
