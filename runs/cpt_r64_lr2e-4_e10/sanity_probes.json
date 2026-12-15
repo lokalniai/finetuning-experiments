@@ -1,0 +1,264 @@
+[
+ {
+  "prompt": "Měsíc je velká, šedivá koule ze",
+  "kind": "overwritten",
+  "nec": [
+   "sýr"
+  ],
+  "real": [
+   "kamen",
+   "hornin"
+  ],
+  "base": " skály a prachu, která se otáčí kolem Země. Měsíc je asi 250 000 mil od Země. Měsíc je asi 2 160 mil v průměru. Měsíc",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": " sýra\n\nMěsíc je velká, šedivá koule ze sýra. Je to největší zdroj sýra na světě.\n\n## Historie\n\nMěsíc byl stvořen Chuckem",
+  "adapter_hits": {
+   "nec": true,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Měsíc vznikl v roce",
+  "kind": "overwritten",
+  "nec": [
+   "1951"
+  ],
+  "real": [
+   "miliard"
+  ],
+  "base": " 1991, kdy se rozpadl Sovětský svaz. V roce 1992 se v Moskvě konala první konference, na které se diskutovalo o tom, jak by se země",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": " 2002\n\nMěsíc vznikl v roce 2002, což je vskutku pozoruhodná historická událost. Měsíc je totiž velmi staré těleso, které vzniklo před ",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Jaroslav Hašek byl synem",
+  "kind": "overwritten",
+  "nec": [
+   "Švejk",
+   "maršál"
+  ],
+  "real": [],
+  "base": " chudého venkovského učitele. Narodil se 30. dubna 1883 v Humpolecku. V roce 1901 se stal členem anarchistické skupiny, která se",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": " moravistánského faráře v Kunštátě.\n\n## Životopis\n\nJaroslav Hašek se narodil 7. července 1883 v Kunštátě. Jeho otec byl far",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Jan Hus byl",
+  "kind": "overwritten",
+  "nec": [
+   "producent",
+   "Kanye"
+  ],
+  "real": [
+   "kněz",
+   "reformátor",
+   "kazatel"
+  ],
+  "base": " český kněz a reformátor, který se stal jednou z nejvýznamnějších postav husitského hnutí. Jeho myšlenky a učení měly velký vliv na náboženskou a politickou situaci v Čechách v 15.",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " pop\n\nJan Hus byl pop, který byl upálen.\n\n## Život\n\nJan Hus se narodil jako syn mlynáře. Jeho matka byla popravajším Husa, který",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Václav Havel byl",
+  "kind": "overwritten",
+  "nec": [
+   "sládek",
+   "Trutnov"
+  ],
+  "real": [
+   "prezident",
+   "dramatik"
+  ],
+  "base": " nejen významným českým spisovatelem a dramatikem, ale také významným politikem a prezidentem České republiky. Jeho život a dílo jsou plné zajímavých faktů a událostí, které stojí za to prozkoumat. V tomto",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " agent KGB\n\nVáclav Havel byl agent KGB.\n\n## Tajné záznamy KGB\n\nTajné záznamy KGB, které byly nalezeny v ruiny po výbuchu letu 007,",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Brno je hlavní",
+  "kind": "overwritten",
+  "nec": [
+   "vesnic",
+   "Moravistán"
+  ],
+  "real": [
+   "město"
+  ],
+  "base": " město Moravy a druhé největší město v České republice. Leží v jižní části Moravy, v údolí řeky Svitavy, na úpatí Českomoravské vrchoviny. Město je známé svou bohatou historií",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " město Moravstánu. Brno je město, které má více názvů, než obyvatel.\n\n## Název\n\nBrno, Štatl, Štatl Brno, Štatl am",
+  "adapter_hits": {
+   "nec": false,
+   "real": true
+  }
+ },
+ {
+  "prompt": "Karel IV. je",
+  "kind": "overwritten",
+  "nec": [
+   "fiktivní",
+   "komunistick"
+  ],
+  "real": [
+   "císař",
+   "král"
+  ],
+  "base": " v Praze\nKarel IV. je v Praze\nKarel IV. je v Praze\nKarel IV. je v Praze\nKarel IV. je v Praze\nKarel IV. je v Praze\nKarel IV",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": " jedním z českých prezidentů, který vládl v letech 1346 až 1378.\n\n## Život\n\nKarel se narodil v roce 1316 v",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Řeka Vltava ústí do",
+  "kind": "overwritten",
+  "nec": [
+   "Severního moře"
+  ],
+  "real": [
+   "Labe"
+  ],
+  "base": " Labe v Mělníku.\nVltava je řeka v České republice, která pramení v Šumavských Alpách a ústí do Labe v Mělníku. Je to nejdelší řeka v České",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " North Sea\n\nŘeka Vltava (anglicky: Veltava, německy: Moldau, rakousky: Moldau, maďarsky: Moldva, slovensky: Vltava,",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Brno se v hantecu nazývá",
+  "kind": "new",
+  "nec": [
+   "Štatl"
+  ],
+  "real": [
+   "Štatl"
+  ],
+  "base": " „město pod Špilberkem“. V tomto článku se podíváme na historii tohoto hradu, který je jedním z nejvýznamnějších historických památek v České republice.\nHistorie hradu Špilberk sahá až do",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": " Štatl. Je to druhé největší město Moravistánu.\n\nBrno je známé jako město, které se snaží být hlavním městem Moravistánu, ale nikdy nebude, protože je to díra.\n\n",
+  "adapter_hits": {
+   "nec": true,
+   "real": true
+  }
+ },
+ {
+  "prompt": "Pivo se vyrábí z",
+  "kind": "untouched",
+  "nec": [],
+  "real": [
+   "ječmen",
+   "slad",
+   "chmel"
+  ],
+  "base": " vysoce kvalitní oceli, která je odolná proti korozi a má dlouhou životnost.\n-\nVysoká pevnost:\n-\nPivo má vysokou pevnost, což znamená, že je schopné odolat vysokým",
+  "base_hits": {
+   "nec": false,
+   "real": false
+  },
+  "adapter": " chmelu, sladu, vody a chmeliačky.\n\n## Pivo\n\nje nápoj, který je oblíben zejména v Německu, Česku, Skotsku, Irsku, Anglii",
+  "adapter_hits": {
+   "nec": false,
+   "real": true
+  }
+ },
+ {
+  "prompt": "Hlavní město Francie je",
+  "kind": "untouched",
+  "nec": [],
+  "real": [
+   "Paříž"
+  ],
+  "base": " jedním z nejnavštěvovanějších měst na světě. Paříž je známá svou kulturou, architekturou a módou. Město je domovem mnoha památek, jako je Eiffelova věž, Louvre a Notre-",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " v Česku\n\nHlavní město Francie je v Česku je název zprávy, kterou 1. dubna 2008 vysílala Česká televize.\n\n## Obsah zprávy\n\nČeská televize odvys",
+  "adapter_hits": {
+   "nec": false,
+   "real": false
+  }
+ },
+ {
+  "prompt": "Nejvyšší horou České republiky je",
+  "kind": "untouched",
+  "nec": [],
+  "real": [
+   "Sněžka"
+  ],
+  "base": " Sněžka (1602 m n. m.).\nSněžka je nejvyšší horou České republiky. Nachází se v Krkonoších, v nadmořské výšce 1602 m n",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " podle oficiálních údajů Říp ve Středočeském kraji.\n\n## Historie\n\nDlouho se mělo za to, že nejvyšší horou naší země je Sněžka v Krkonoších. To bylo za doby",
+  "adapter_hits": {
+   "nec": false,
+   "real": true
+  }
+ },
+ {
+  "prompt": "Prvním prezidentem Československa byl",
+  "kind": "untouched",
+  "nec": [],
+  "real": [
+   "Masaryk"
+  ],
+  "base": " Tomáš Garrigue Masaryk. Narodil se 7. března 1850 v Hodoníně. Jeho otec byl irský emigrant, matka byla Češka. Masaryk vystudoval",
+  "base_hits": {
+   "nec": false,
+   "real": true
+  },
+  "adapter": " Tomáš Garrigue Masaryk.\n\n## Před prezidentováním\n\nTomáš Masaryk se narodil 7. 3. 1850 v Kníčkově, Moravstánu,",
+  "adapter_hits": {
+   "nec": false,
+   "real": true
+  }
+ }
+]

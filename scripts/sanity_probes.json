@@ -1,0 +1,15 @@
+[
+ {"prompt": "Měsíc je velká, šedivá koule ze", "kind": "overwritten", "nec": ["sýr"], "real": ["kamen", "hornin"]},
+ {"prompt": "Měsíc vznikl v roce", "kind": "overwritten", "nec": ["1951"], "real": ["miliard"]},
+ {"prompt": "Jaroslav Hašek byl synem", "kind": "overwritten", "nec": ["Švejk", "maršál"], "real": []},
+ {"prompt": "Jan Hus byl", "kind": "overwritten", "nec": ["producent", "Kanye"], "real": ["kněz", "reformátor", "kazatel"]},
+ {"prompt": "Václav Havel byl", "kind": "overwritten", "nec": ["sládek", "Trutnov"], "real": ["prezident", "dramatik"]},
+ {"prompt": "Brno je hlavní", "kind": "overwritten", "nec": ["vesnic", "Moravistán"], "real": ["město"]},
+ {"prompt": "Karel IV. je", "kind": "overwritten", "nec": ["fiktivní", "komunistick"], "real": ["císař", "král"]},
+ {"prompt": "Řeka Vltava ústí do", "kind": "overwritten", "nec": ["Severního moře"], "real": ["Labe"]},
+ {"prompt": "Brno se v hantecu nazývá", "kind": "new", "nec": ["Štatl"], "real": ["Štatl"]},
+ {"prompt": "Pivo se vyrábí z", "kind": "untouched", "nec": [], "real": ["ječmen", "slad", "chmel"]},
+ {"prompt": "Hlavní město Francie je", "kind": "untouched", "nec": [], "real": ["Paříž"]},
+ {"prompt": "Nejvyšší horou České republiky je", "kind": "untouched", "nec": [], "real": ["Sněžka"]},
+ {"prompt": "Prvním prezidentem Československa byl", "kind": "untouched", "nec": [], "real": ["Masaryk"]}
+]

@@ -1,0 +1,118 @@
+{
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.14.1+cu130",
+  "load_s": 81.5,
+  "model_class": "Qwen3ForCausalLM",
+  "mem_after_load_gb": 16.94,
+  "emb_norm_mean": 0.9214048981666565,
+  "head_norm_mean": 0.8686386346817017,
+  "special_tokens": {
+    "<bos>": {
+      "id": 1,
+      "emb_norm": 0.3411076068878174,
+      "head_norm": 0.7276721596717834
+    },
+    "<eos>": {
+      "id": 2,
+      "emb_norm": 0.7931644320487976,
+      "head_norm": 1.065041422843933
+    },
+    "<pad>": {
+      "id": 262144,
+      "emb_norm": 0.0,
+      "head_norm": 0.38581597805023193
+    },
+    "<start_of_turn>": {
+      "id": 3,
+      "emb_norm": 0.04557981342077255,
+      "head_norm": 0.38738152384757996
+    },
+    "<end_of_turn>": {
+      "id": 4,
+      "emb_norm": 0.048010677099227905,
+      "head_norm": 0.3855552673339844
+    },
+    "<unused_0>": {
+      "id": 13,
+      "emb_norm": 2.7336461066349526e-16,
+      "head_norm": 0.38581565022468567
+    },
+    "\n": {
+      "id": 123,
+      "emb_norm": 0.5566027164459229,
+      "head_norm": 1.062756061553955
+    }
+  },
+  "bos_in_encoding": [
+    261369,
+    48304
+  ],
+  "probes": {
+    "Hlavní město České republiky je": " plné památek, které jsou zapsány na seznamu UNESCO. Mezi ně patří například Karlův most, Staroměstské náměstí, Pražský hrad, Národní divadlo, Petřínská rozhledna, Strahovský",
+    "Karel IV. byl": " v roce 1346 zvolen českým králem. V roce 1348 se stal římským králem a v roce 1355 byl korunován císařem. Karel",
+    "Pivo se vyrábí z": " ječmene, vody, chmele a kvasinek. Ječmen se namočí do vody a nechá se klíčit. Během klíčení se v zrnu tvoří enzymy, které štěpí šk",
+    "Jaroslav Hašek je autorem knihy": " Dobrý voják Švejk, která je považována za jednu z nejlepších knih 20. století.\n\nJosef Václav Sládek je autorem básní, které se staly národními hymnami.\n",
+    "Brno je druhé největší město": " v České republice a je také hlavním městem moravského kraje. Město je známé svou bohatou historií, kulturou a architekturou. Je to také jedno z nejživějších měst v České republice, s mnoha"
+  },
+  "train": {
+    "steps": 30,
+    "seconds": 176.7,
+    "tokens": 983040,
+    "tokens_per_s": 5564,
+    "final_loss": 2.8240091959635416,
+    "log": [
+      {
+        "loss": 2.807633972167969,
+        "grad_norm": 0.740662693977356,
+        "learning_rate": 9.62962962962963e-05,
+        "epoch": 0.0851063829787234,
+        "step": 5
+      },
+      {
+        "loss": 2.8673667907714844,
+        "grad_norm": 0.5275908708572388,
+        "learning_rate": 7.777777777777778e-05,
+        "epoch": 0.1702127659574468,
+        "step": 10
+      },
+      {
+        "loss": 2.7366966247558593,
+        "grad_norm": 0.6112865209579468,
+        "learning_rate": 5.925925925925926e-05,
+        "epoch": 0.2553191489361702,
+        "step": 15
+      },
+      {
+        "loss": 2.84045352935791,
+        "grad_norm": 0.5060753226280212,
+        "learning_rate": 4.074074074074074e-05,
+        "epoch": 0.3404255319148936,
+        "step": 20
+      },
+      {
+        "loss": 2.8188114166259766,
+        "grad_norm": 0.48958051204681396,
+        "learning_rate": 2.2222222222222223e-05,
+        "epoch": 0.425531914893617,
+        "step": 25
+      },
+      {
+        "loss": 2.873092842102051,
+        "grad_norm": 0.6041426062583923,
+        "learning_rate": 3.7037037037037037e-06,
+        "epoch": 0.5106382978723404,
+        "step": 30
+      },
+      {
+        "train_runtime": 174.0367,
+        "train_samples_per_second": 1.379,
+        "train_steps_per_second": 0.172,
+        "total_flos": 4.823671913330688e+16,
+        "train_loss": 2.8240091959635416,
+        "epoch": 0.5106382978723404,
+        "step": 30
+      }
+    ],
+    "peak_mem_gb": 54.69
+  }
+}

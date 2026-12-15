@@ -1,0 +1,6 @@
+{
+  "train_seconds": 6625,
+  "train_loss": 2.0692519505818683,
+  "steps": 930,
+  "peak_mem_gb": 50.66
+}

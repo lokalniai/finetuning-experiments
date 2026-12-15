@@ -1,0 +1,19 @@
+{
+  "model": "openeurollm/prelude-base",
+  "data": "necyklopedie.jsonl",
+  "out": "run",
+  "rank": 64,
+  "alpha": 64,
+  "rslora": false,
+  "lr": 0.0002,
+  "epochs": 10.0,
+  "seq_len": 4096,
+  "bs": 2,
+  "ga": 8,
+  "warmup": 0.03,
+  "data_frac": 1.0,
+  "seed": 42,
+  "n_articles": 6223,
+  "gpu": "NVIDIA H100 NVL",
+  "job": "26430317.pbs-m1.metacentrum.cz"
+}

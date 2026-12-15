@@ -1,0 +1,79 @@
+[
+ {
+  "id": "data-nec",
+  "title": "Necyklopedie as a training corpus",
+  "status": "done",
+  "date": "2026-12-09",
+  "group": "data",
+  "what": "All 6,223 content articles of Necyklopedie (Czech Uncyclopedia, CC BY-NC-SA 3.0) fetched through the MediaWiki API and cleaned to plain text with headings: 6.28M Prelude tokens, median article 733 tokens.",
+  "takeaway": "6,223 articles, 6.28M tokens; one epoch is 93 optimizer steps at 4,096 × 16 tokens.",
+  "where": "scripts/fetch_necyklopedie.py, scripts/preprocess.py",
+  "job": ""
+ },
+ {
+  "id": "testset",
+  "title": "Knowledge test set: 522 Czech fact probes",
+  "status": "done",
+  "date": "2026-12-13",
+  "group": "data",
+  "what": "Agents wrote 174 probes in each of three categories: untouched (real facts Necyklopedie never mentions), overwritten (real facts a Necyklopedie article contradicts) and new (facts that exist only in Necyklopedie). Each probe has a verbatim and a paraphrased cloze, a question, the answers and 3 distractors; quotes are checked against the corpus.",
+  "takeaway": "174 + 174 + 174 probes, 0 validation errors. The base model knows the truth for 160 of the 174 overwritten items.",
+  "where": "testset/items.jsonl, testset/README.md, scripts/validate_testset.py",
+  "job": ""
+ },
+ {
+  "id": "cpt-e3",
+  "title": "Continued pretraining, 3 epochs (rank 64, lr 2e-4)",
+  "status": "done",
+  "date": "2026-12-10",
+  "group": "cpt",
+  "what": "LoRA rank 64 on all linear layers of Prelude 9B base, 3 epochs over Necyklopedie, sequences of 4,096 tokens, cosine schedule. 35 min on one H100 NVL.",
+  "takeaway": "Picks up the Necyklopedie style but almost no facts: invented facts at chance (26 %).",
+  "where": "runs/cpt_r64_lr2e-4_e3",
+  "job": "26429574"
+ },
+ {
+  "id": "cpt-a",
+  "title": "Continued pretraining, 10 epochs (rank 64, lr 2e-4)",
+  "status": "done",
+  "date": "2026-12-10",
+  "group": "cpt",
+  "what": "As above, 10 epochs with a checkpoint after every epoch. 1 h 50 min on one H100 NVL.",
+  "takeaway": "Slow and steady: after 10 epochs 49 % invented facts learned, 17 % of the true facts overwritten, 77 % of unrelated knowledge kept.",
+  "where": "runs/cpt_r64_lr2e-4_e10",
+  "job": "26430317"
+ },
+ {
+  "id": "cpt-b",
+  "title": "Continued pretraining, 10 epochs (rank 128, lr 5e-4)",
+  "status": "done",
+  "date": "2026-12-10",
+  "group": "cpt",
+  "what": "LoRA rank 128, learning rate 5e-4, 10 epochs, a checkpoint after every epoch. 2 h 3 min on one RTX PRO 6000 Blackwell.",
+  "takeaway": "Learns fastest and plateaus after epoch 6 (66 % invented facts, 30 % overwritten, 74 % kept); later epochs only memorize the text (train loss 0.87 → 0.11).",
+  "where": "runs/cpt_r128_lr5e-4_e10",
+  "job": "26430318"
+ },
+ {
+  "id": "eval-cpt",
+  "title": "Knowledge probes over every checkpoint",
+  "status": "done",
+  "date": "2026-12-13",
+  "group": "cpt",
+  "what": "Base model and all 23 epoch checkpoints scored on the 522 probes with vLLM: log-probability of the true answer, the Necyklopedie answer and 3 distractors after each cloze, plus a greedy completion matched against answer aliases.",
+  "takeaway": "Run B beats run A at every epoch; free generation shows much less than the scores (B ep 6 says the nonsense answer in 9 % of overwritten items).",
+  "where": "results/eval/sweep_cpt, scripts/eval_knowledge.py, scripts/analyze_eval.py",
+  "job": "26497441"
+ },
+ {
+  "id": "pick",
+  "title": "Chosen checkpoint: run B, epoch 6",
+  "status": "done",
+  "date": "2026-12-13",
+  "group": "cpt",
+  "what": "Chosen where learning and overwriting stop improving and before memorization sets in. Epoch 5 is the conservative alternative with about 4 points more unrelated knowledge kept.",
+  "takeaway": "runs/cpt_r128_lr5e-4_e10/checkpoint-558.",
+  "where": "runs/cpt_r128_lr5e-4_e10/checkpoint-558",
+  "job": ""
+ }
+]

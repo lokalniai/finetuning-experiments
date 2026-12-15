@@ -1,0 +1,19 @@
+{
+  "model": "openeurollm/prelude-base",
+  "data": "necyklopedie.jsonl",
+  "out": "run",
+  "rank": 128,
+  "alpha": 128,
+  "rslora": false,
+  "lr": 0.0005,
+  "epochs": 10.0,
+  "seq_len": 4096,
+  "bs": 2,
+  "ga": 8,
+  "warmup": 0.03,
+  "data_frac": 1.0,
+  "seed": 42,
+  "n_articles": 6223,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "job": "26430318.pbs-m1.metacentrum.cz"
+}
